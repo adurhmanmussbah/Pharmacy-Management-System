@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="windowModality">
+   <enum>Qt::NonModal</enum>
+  </property>
+  <property name="enabled">
+   <bool>true</bool>
+  </property>
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1365</width>
+    <height>901</height>
+   </rect>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>1365</width>
+    <height>901</height>
+   </size>
+  </property>
+  <property name="cursor">
+   <cursorShape>ArrowCursor</cursorShape>
+  </property>
+  <property name="windowTitle">
+   <string>صيدلية د/ محمد اسماعيل</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">font: 16pt &quot;Arial&quot;;</string>
+  </property>
+  <property name="animated">
+   <bool>true</bool>
+  </property>
+  <property name="documentMode">
+   <bool>false</bool>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QMdiArea" name="mdiArea">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>9</y>
+      <width>1091</width>
+      <height>851</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QWidget" name="verticalLayoutWidget">
+    <property name="geometry">
+     <rect>
+      <x>1120</x>
+      <y>9</y>
+      <width>231</width>
+      <height>821</height>
+     </rect>
+    </property>
+    <layout class="QVBoxLayout" name="verticalLayout">
+     <item>
+      <widget class="QPushButton" name="pushButton">
+       <property name="text">
+        <string>اضافة عميل </string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="pushButton_2">
+       <property name="text">
+        <string>تعديل/حذف عميل</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="pushButton_3">
+       <property name="text">
+        <string>استعراض عملائي</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="pushButton_4">
+       <property name="text">
+        <string>عملية سحب</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="pushButton_5">
+       <property name="text">
+        <string>عملية دفع</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="pushButton_6">
+       <property name="text">
+        <string>نشاط عملائي </string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="pushButton_8">
+       <property name="text">
+        <string>نشاط عملائي في فترة محددة</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="pushButton_7">
+       <property name="text">
+        <string>سجل البحث</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1365</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menu">
+    <property name="title">
+     <string>عملائي</string>
+    </property>
+    <addaction name="action"/>
+    <addaction name="action_10"/>
+    <addaction name="action_3"/>
+   </widget>
+   <widget class="QMenu" name="menu_2">
+    <property name="title">
+     <string>عمليات</string>
+    </property>
+    <addaction name="action_5"/>
+    <addaction name="action_6"/>
+   </widget>
+   <widget class="QMenu" name="menu_3">
+    <property name="title">
+     <string>استعلامات</string>
+    </property>
+    <addaction name="action_8"/>
+    <addaction name="action_11"/>
+    <addaction name="action_12"/>
+   </widget>
+   <addaction name="menu"/>
+   <addaction name="menu_2"/>
+   <addaction name="menu_3"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="action">
+   <property name="text">
+    <string>اضافة</string>
+   </property>
+  </action>
+  <action name="action_2">
+   <property name="text">
+    <string>تعديل</string>
+   </property>
+  </action>
+  <action name="action_3">
+   <property name="text">
+    <string>استعراض الكل</string>
+   </property>
+  </action>
+  <action name="action_4">
+   <property name="text">
+    <string>كشف حساب</string>
+   </property>
+  </action>
+  <action name="action_5">
+   <property name="text">
+    <string>سحب</string>
+   </property>
+  </action>
+  <action name="action_6">
+   <property name="text">
+    <string>دفع </string>
+   </property>
+  </action>
+  <action name="action_7">
+   <property name="text">
+    <string>رصيد عميل</string>
+   </property>
+  </action>
+  <action name="action_8">
+   <property name="text">
+    <string>نشاط عميل</string>
+   </property>
+  </action>
+  <action name="action_9">
+   <property name="text">
+    <string>احصائيات</string>
+   </property>
+  </action>
+  <action name="action_10">
+   <property name="text">
+    <string>تعديل/حذف</string>
+   </property>
+  </action>
+  <action name="action_11">
+   <property name="text">
+    <string>نشاط عميل (مدة)</string>
+   </property>
+  </action>
+  <action name="action_12">
+   <property name="text">
+    <string>سجل البحث</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
